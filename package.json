@@ -1,5 +1,5 @@
 {
-  "name": "workspace",
+  "name": "data-lineage-registry",
   "version": "1.0.0",
   "description": "Data Lineage Registry single-page application",
   "scripts": {
@@ -9,15 +9,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/carmenbonciog/zth.git"
+    "url": "git+https://github.com/carmenbonciog/data-lineage-registry.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/carmenbonciog/zth/issues"
+    "url": "https://github.com/carmenbonciog/data-lineage-registry/issues"
   },
-  "homepage": "https://github.com/carmenbonciog/zth#readme",
+  "homepage": "https://github.com/carmenbonciog/data-lineage-registry#readme",
   "dependencies": {
     "lucide-react": "^1.17.0",
     "react": "^19.2.7",
