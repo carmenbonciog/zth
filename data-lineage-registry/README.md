@@ -53,3 +53,17 @@ src/
   index.css   // Tailwind directives, Inter font import, base styles
   main.jsx    // React entry point
 ```
+
+## No-build / "open in a browser" variant
+
+Need to share the registry with teammates who don't have Node.js
+and you don't want to host a server? Use the single-file build:
+
+- File: [`standalone/data-lineage-registry.html`](standalone/data-lineage-registry.html)
+- Deployment notes (SharePoint, OneDrive, Teams Files, etc.):
+  [`standalone/README.md`](standalone/README.md)
+
+That file is the same app as `src/App.jsx`, but loads React, Tailwind
+and lucide-react from public CDNs and transforms its JSX in the
+browser. Drop it in SharePoint / OneDrive / Teams Files and anyone
+with access can open it — no install, no hosting required.
